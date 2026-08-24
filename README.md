@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 Build the frontend HTTP layer for **Threadbase**. The Express backend is **already finished** —
@@ -32,3 +33,6 @@ Open http://localhost:5173.
 
 > Reminder: `.env.development` is git-ignored on purpose. Never commit real env files —
 > commit the `.example` instead.
+=======
+# Axios-Instance-and-Vite-Environment-Variables
+>>>>>>> origin/main
